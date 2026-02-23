@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual env
+.venv/
+backend/.venv/
+
+# Env files
+.env
+*.env
+!backend/.env.example
+
+# Flutter / Dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Misc
+*.log
